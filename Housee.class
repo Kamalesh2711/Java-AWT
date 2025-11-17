@@ -1,0 +1,98 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+public class House {
+   private int id;
+   private String address;
+   private double rentAmount;
+   private int bedrooms;
+   private int bathrooms;
+   private int areaSqft;
+   private boolean available;
+   private String ownerName;
+   private String contactNumber;
+
+   public House() {
+   }
+
+   public House(String var1, double var2, int var4, int var5, int var6, String var7, String var8) {
+      this.address = var1;
+      this.rentAmount = var2;
+      this.bedrooms = var4;
+      this.bathrooms = var5;
+      this.areaSqft = var6;
+      this.ownerName = var7;
+      this.contactNumber = var8;
+      this.available = true;
+   }
+
+   public int getId() {
+      return this.id;
+   }
+
+   public void setId(int var1) {
+      this.id = var1;
+   }
+
+   public String getAddress() {
+      return this.address;
+   }
+
+   public void setAddress(String var1) {
+      this.address = var1;
+   }
+
+   public double getRentAmount() {
+      return this.rentAmount;
+   }
+
+   public void setRentAmount(double var1) {
+      this.rentAmount = var1;
+   }
+
+   public int getBedrooms() {
+      return this.bedrooms;
+   }
+
+   public void setBedrooms(int var1) {
+      this.bedrooms = var1;
+   }
+
+   public int getBathrooms() {
+      return this.bathrooms;
+   }
+
+   public void setBathrooms(int var1) {
+      this.bathrooms = var1;
+   }
+
+   public int getAreaSqft() {
+      return this.areaSqft;
+   }
+
+   public void setAreaSqft(int var1) {
+      this.areaSqft = var1;
+   }
+
+   public boolean isAvailable() {
+      return this.available;
+   }
+
+   public void setAvailable(boolean var1) {
+      this.available = var1;
+   }
+
+   public String getOwnerName() {
+      return this.ownerName;
+   }
+
+   public void setOwnerName(String var1) {
+      this.ownerName = var1;
+   }
+
+   public String getContactNumber() {
+      return this.contactNumber;
+   }
+
+   public void setContactNumber(String var1) {
+      this.contactNumber = var1;
+   }
+}

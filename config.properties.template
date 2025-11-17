@@ -1,0 +1,6 @@
+## Copy this file to config.properties and update values before running
+url=jdbc:mysql://localhost:3306/house_renting_system
+user=root
+password=your_mysql_password_here
+useSSL=false
+autoReconnect=true
